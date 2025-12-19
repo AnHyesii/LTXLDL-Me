@@ -1,0 +1,5 @@
+Rule,Condition,Count,Percentage
+Invalid Price Outlier,Price <=5.0 or Price > 1519.55,43181,37.95130954473546
+Min Nights Outlier,minimum_nights > 365,76,0.06679557039901564
+Total Records Before QA,N/A,113780,100.0
+Total Records After QA,N/A,70527,61.98541044120232

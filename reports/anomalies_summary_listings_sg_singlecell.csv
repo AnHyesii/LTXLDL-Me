@@ -1,0 +1,7 @@
+,count,pct
+price_room_type_outlier,0,0.0
+coord_neigh_mismatch,0,0.0
+price_outlier_iqr,1208,32.710533441646355
+duplicate_nearby,1713,46.38505280259951
+min_max_nights_anomaly,15,0.4061738424045491
+any_anomaly,2352,63.6880584890333
